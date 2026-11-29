@@ -1,7 +1,7 @@
-# MISSION-Today
+# MISSION-Today  ----Website and Mobile Application 
 
 MISSION-Today is a demo task planner for organizing daily work. It combines a date-based calendar, task tracking, focus tools, reminders, music search, mini-games, and PDF export in one React web application.
-
+##Download the .Apk file to use in your Smartphone (DEMO-Application) 
 ## Live website
 
 Visit **[MISSION-Today on GitHub Pages](https://sanchitjadhav007.github.io/MISSION-Today/)**.
